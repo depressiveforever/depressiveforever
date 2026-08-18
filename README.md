@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,35:2c1f4a,65:4a2f5c,100:07070b&height=230&section=header&text=I%20BUILD.%20I%20BREAK.%20I%20FIX.&fontSize=36&fontColor=f5f5f7&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-<a href="https://readme-typing-svg.demolab.com/">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=9B7CFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web+Designer;Game+Modding+%2F+Steam+Workshop;Cybersecurity+%26+SysAdmin" alt="Typing SVG" />
-</a>
+<p align="center"><b>Full-Stack Dev &amp; Web Designer &amp; Game Modding &amp; Cybersecurity &amp; SysAdmin</b></p>
 
 <br/>
 
@@ -122,14 +120,6 @@ Relational schemas, server hardening, security audits
 ![Followers](https://img.shields.io/github/followers/depressiveforever?style=for-the-badge&color=9b7cff&labelColor=101017)
 ![Last Commit](https://img.shields.io/github/last-commit/depressiveforever/portfolio?style=for-the-badge&color=ff55b8&labelColor=101017)
 ![Profile Views](https://komarev.com/ghpvc/?username=depressiveforever&style=for-the-badge&color=9b7cff&label=PROFILE+VIEWS)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=depressiveforever&show_icons=true&theme=dark&bg_color=07070b&border_color=292933&title_color=f5f5f7&text_color=9b9ba9&icon_color=9b7cff&hide_border=false" width="100%"/>
 
 </div>
 
