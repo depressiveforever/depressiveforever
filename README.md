@@ -62,7 +62,7 @@ System administration, Bash/PowerShell
 ![TS](https://img.shields.io/badge/-TypeScript-101017?style=flat-square&logo=typescript&logoColor=3178c6)
 ![Node](https://img.shields.io/badge/-Node.js-101017?style=flat-square&logo=node.js&logoColor=339933)
 ![Python](https://img.shields.io/badge/-Python-101017?style=flat-square&logo=python&logoColor=3776ab)
-![C#](https://img.shields.io/badge/-C%23%20/%20.NET-101017?style=flat-square&logo=csharp&logoColor=9b7cff)
+![C#](https://img.shields.io/badge/-C%23%20/%20.NET-101017?style=flat-square&logo=dotnet&logoColor=9b7cff)
 ![C++](https://img.shields.io/badge/-C++-101017?style=flat-square&logo=cplusplus&logoColor=00599c)
 ![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
 ![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
@@ -98,15 +98,9 @@ System administration, Bash/PowerShell
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=depressiveforever&show_icons=true&theme=dark&bg_color=07070b&border_color=292933&title_color=f5f5f7&text_color=9b9ba9&icon_color=9b7cff&hide_border=false" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=depressiveforever&theme=dark&background=07070b&border=292933&stroke=292933&ring=9b7cff&fire=ff55b8&currStreakLabel=f5f5f7&sideLabels=f5f5f7&dates=9b9ba9" width="100%"/>
+![Followers](https://img.shields.io/github/followers/depressiveforever?style=for-the-badge&color=9b7cff&labelColor=101017&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/depressiveforever/portfolio?style=for-the-badge&color=ff55b8&labelColor=101017)
+![Profile Views](https://komarev.com/ghpvc/?username=depressiveforever&style=for-the-badge&color=9b7cff&label=PROFILE+VIEWS)
 
 </div>
 
