@@ -62,7 +62,7 @@ System administration, Bash/PowerShell
 ![TS](https://img.shields.io/badge/-TypeScript-101017?style=flat-square&logo=typescript&logoColor=3178c6)
 ![Node](https://img.shields.io/badge/-Node.js-101017?style=flat-square&logo=node.js&logoColor=339933)
 ![Python](https://img.shields.io/badge/-Python-101017?style=flat-square&logo=python&logoColor=3776ab)
-![C#](https://img.shields.io/static/v1?label=&message=C%23%20/%20.NET&color=101017&style=flat-square&logo=c-sharp&logoColor=9b7cff)
+![C#](https://img.shields.io/static/v1?label=&message=C%23%20/%20.NET&color=101017&style=flat-square&logo=csharp&logoColor=9b7cff)
 ![C++](https://img.shields.io/badge/-C++-101017?style=flat-square&logo=cplusplus&logoColor=00599c)
 ![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
 ![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
