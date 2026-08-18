@@ -7,7 +7,8 @@
 <a href="https://depressiveforever.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff&labelColor=101017" /></a>
 <a href="https://www.reddit.com/user/cxzbipolar/"><img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
 <a href="https://x.com/convulsivever"><img src="https://img.shields.io/badge/X-101017?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://t.me/convulsiveme"><img src="https://img.shields.io/badge/TELEGRAM-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://www.instagram.com/convulsivever"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://discord.gg/RpKSfef3jF"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="mailto:zxcbipolared@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9b7cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
@@ -97,8 +98,15 @@ System administration, Bash/PowerShell
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=depressiveforever&show_icons=true&theme=dark&bg_color=07070b&border_color=292933&title_color=f5f5f7&text_color=9b9ba9&icon_color=9b7cff&hide_border=false&rank_icon=percentile" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=depressiveforever&theme=dark&background=07070b&border=292933&stroke=292933&ring=9b7cff&fire=ff55b8&currStreakLabel=f5f5f7&sideLabels=f5f5f7&dates=9b9ba9" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=depressiveforever&show_icons=true&theme=dark&bg_color=07070b&border_color=292933&title_color=f5f5f7&text_color=9b9ba9&icon_color=9b7cff&hide_border=false" width="100%"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=depressiveforever&theme=dark&background=07070b&border=292933&stroke=292933&ring=9b7cff&fire=ff55b8&currStreakLabel=f5f5f7&sideLabels=f5f5f7&dates=9b9ba9" width="100%"/>
 
 </div>
 
