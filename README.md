@@ -1,90 +1,109 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:2c1f4a,100:07070b&height=210&section=header&text=I%20BUILD.%20I%20BREAK.%20I%20FIX.&fontSize=34&fontColor=f5f5f7&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Web%20Designer%20%C2%B7%20Game%20Modding%20%C2%B7%20Cybersecurity&descAlignY=60&descSize=15&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,35:2c1f4a,65:4a2f5c,100:07070b&height=230&section=header&text=I%20BUILD.%20I%20BREAK.%20I%20FIX.&fontSize=36&fontColor=f5f5f7&fontAlignY=38&animation=fadeIn" width="100%"/>
+
+<a href="https://readme-typing-svg.demolab.com/">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=9B7CFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web+Designer;Game+Modding+%2F+Steam+Workshop;Cybersecurity+%26+SysAdmin" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<a href="https://depressiveforever.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff&labelColor=101017" /></a>
+<a href="https://depressiveforever.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff" /></a>
 <a href="https://www.reddit.com/user/cxzbipolar/"><img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
 <a href="https://x.com/convulsivever"><img src="https://img.shields.io/badge/X-101017?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://www.instagram.com/convulsivever"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://discord.gg/RpKSfef3jF"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zxcbipolared@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9b7cff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
+<br/>
+
+<a href="https://t.me/convulsiveme"><img src="https://img.shields.io/badge/TELEGRAM-@convulsiveme-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/TELEGRAM-@devastatedpersonality-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+
 </div>
 
 <br/>
 
-## 01 — About
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070b,100:07070b&height=2&section=header" width="100%"/>
+
+## 01 · About
+
+<table>
+<tr><td>
 
 **Practicality by default.**
 
-A developer with hands-on experience in programming, script automation, and system administration. Solid understanding of OS architecture, networking, and core cybersecurity principles. Code should solve a real technical problem — cleanly, efficiently, and reliably.
+A developer with hands-on experience in programming, script automation, and system administration. Solid understanding of OS architecture, networking, and core cybersecurity principles.
 
-`Full-Stack` `Web Design` `Game Modding` `Cybersecurity` `System Administration`
+Code should solve a real technical problem — cleanly, efficiently, and reliably. No fluff, no over-engineering, just things that work.
 
 <br/>
 
-## 02 — Stack
+`FULL-STACK` `WEB DESIGN` `GAME MODDING` `CYBERSECURITY` `SYSADMIN`
+
+</td></tr>
+</table>
+
+<br/>
+
+## 02 · Stack
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
-**JavaScript, TypeScript & Node.js**
-Discord bots, API integration, async programming
+### 🌐 Web & Backend
+Discord bots, REST API integration, async programming, responsive UI
 
-**Python**
-Automation, data parsing, backend logic
-
-**C# / C++ / Java / Lua**
-.NET desktop apps, data structures, game modding
+![JS](https://img.shields.io/badge/-JavaScript-101017?style=flat-square&logo=javascript&logoColor=f7df1e)
+![TS](https://img.shields.io/badge/-TypeScript-101017?style=flat-square&logo=typescript&logoColor=3178c6)
+![Node](https://img.shields.io/badge/-Node.js-101017?style=flat-square&logo=node.js&logoColor=339933)
+![HTML](https://img.shields.io/badge/-HTML5-101017?style=flat-square&logo=html5&logoColor=e34f26)
+![CSS](https://img.shields.io/badge/-CSS3-101017?style=flat-square&logo=css3&logoColor=1572b6)
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
-**HTML5 & CSS3**
-Responsive layouts, UI components
+### ⚙️ Systems & Modding
+Desktop apps, OOP across four languages, game modding logic
 
-**Cybersecurity & Networking**
-Security audits, TCP/IP, DNS, HTTP/S
+![Python](https://img.shields.io/badge/-Python-101017?style=flat-square&logo=python&logoColor=3776ab)
+![CSharp](https://img.shields.io/badge/-C%23-101017?style=flat-square&logo=csharp&logoColor=9b7cff)
+![Dotnet](https://img.shields.io/badge/-.NET-101017?style=flat-square&logo=dotnet&logoColor=9b7cff)
+![C++](https://img.shields.io/badge/-C++-101017?style=flat-square&logo=cplusplus&logoColor=00599c)
+![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
+![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
 
-**Linux & Windows**
-System administration, Bash/PowerShell
+</td>
+<td valign="top" width="33%">
+
+### 🔐 Data & Infra
+Relational schemas, server hardening, security audits
+
+![MySQL](https://img.shields.io/badge/-MySQL-101017?style=flat-square&logo=mysql&logoColor=4479a1)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-101017?style=flat-square&logo=postgresql&logoColor=4169e1)
+![SQLite](https://img.shields.io/badge/-SQLite-101017?style=flat-square&logo=sqlite&logoColor=003b57)
+![Linux](https://img.shields.io/badge/-Linux-101017?style=flat-square&logo=linux&logoColor=fcc624)
+![Windows](https://img.shields.io/badge/-Windows-101017?style=flat-square&logo=windows11&logoColor=0078d4)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-![JS](https://img.shields.io/badge/-JavaScript-101017?style=flat-square&logo=javascript&logoColor=f7df1e)
-![TS](https://img.shields.io/badge/-TypeScript-101017?style=flat-square&logo=typescript&logoColor=3178c6)
-![Node](https://img.shields.io/badge/-Node.js-101017?style=flat-square&logo=node.js&logoColor=339933)
-![Python](https://img.shields.io/badge/-Python-101017?style=flat-square&logo=python&logoColor=3776ab)
-![C#](https://img.shields.io/static/v1?label=&message=C%23%20/%20.NET&color=101017&style=flat-square&logo=csharp&logoColor=9b7cff)
-![C++](https://img.shields.io/badge/-C++-101017?style=flat-square&logo=cplusplus&logoColor=00599c)
-![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
-![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
-![MySQL](https://img.shields.io/badge/-MySQL-101017?style=flat-square&logo=mysql&logoColor=4479a1)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-101017?style=flat-square&logo=postgresql&logoColor=4169e1)
-![SQLite](https://img.shields.io/badge/-SQLite-101017?style=flat-square&logo=sqlite&logoColor=003b57)
-![Linux](https://img.shields.io/badge/-Linux-101017?style=flat-square&logo=linux&logoColor=fcc624)
-
-</div>
-
 <br/>
 
-## 03 — Selected Work
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070b,100:07070b&height=2&section=header" width="100%"/>
 
-| | |
-|---|---|
-| **01 / Game Modding** | Original mod published on Steam Workshop — custom game logic, optimized assets, and scripting. `Lua` |
-| **02 / Automation** | Custom Discord bots in Python and Node.js for server administration and moderation. `Python` `Node.js` `REST API` |
-| **03 / Interactive Systems** | Slash commands, buttons, modals, webhooks, and third-party REST API integrations. |
-| **04 / APIs & Integrations** | REST API design, OAuth authorization, connecting bots and web apps to external services. |
-| **05 / Databases** | Relational schema design and query optimization in MySQL, PostgreSQL, and SQLite. |
-| **06 / Security & DevOps** | Server hardening, security audits, Linux/Windows administration, deployment automation. |
+## 03 · Selected Work
+
+<table>
+<tr><td width="60px" align="center"><b>01</b></td><td><b>Game Modding</b><br/><sub>Original mod published on Steam Workshop — custom game logic, optimized assets, and scripting.</sub></td><td align="right"><code>Lua</code></td></tr>
+<tr><td align="center"><b>02</b></td><td><b>Automation</b><br/><sub>Custom Discord bots in Python & Node.js for server administration and moderation.</sub></td><td align="right"><code>Python</code> <code>Node.js</code></td></tr>
+<tr><td align="center"><b>03</b></td><td><b>Interactive Systems</b><br/><sub>Slash commands, buttons, modals, webhooks, and third-party REST API integrations.</sub></td><td align="right"><code>REST</code></td></tr>
+<tr><td align="center"><b>04</b></td><td><b>APIs & Integrations</b><br/><sub>REST API design, OAuth authorization, connecting bots and web apps to external services.</sub></td><td align="right"><code>OAuth</code></td></tr>
+<tr><td align="center"><b>05</b></td><td><b>Databases</b><br/><sub>Relational schema design and query optimization in MySQL, PostgreSQL, and SQLite.</sub></td><td align="right"><code>SQL</code></td></tr>
+<tr><td align="center"><b>06</b></td><td><b>Security & DevOps</b><br/><sub>Server hardening, security audits, Linux/Windows administration, deployment automation.</sub></td><td align="right"><code>DevOps</code></td></tr>
+</table>
 
 <div align="center">
 
@@ -94,11 +113,13 @@ System administration, Bash/PowerShell
 
 <br/>
 
-## 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070b,100:07070b&height=2&section=header" width="100%"/>
+
+## 04 · Stats
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/depressiveforever?style=for-the-badge&color=9b7cff&labelColor=101017&logoColor=white)
+![Followers](https://img.shields.io/github/followers/depressiveforever?style=for-the-badge&color=9b7cff&labelColor=101017)
 ![Last Commit](https://img.shields.io/github/last-commit/depressiveforever/portfolio?style=for-the-badge&color=ff55b8&labelColor=101017)
 ![Profile Views](https://komarev.com/ghpvc/?username=depressiveforever&style=for-the-badge&color=9b7cff&label=PROFILE+VIEWS)
 
@@ -108,6 +129,16 @@ System administration, Bash/PowerShell
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:2c1f4a,100:07070b&height=100&section=footer" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=depressiveforever&show_icons=true&theme=dark&bg_color=07070b&border_color=292933&title_color=f5f5f7&text_color=9b9ba9&icon_color=9b7cff&hide_border=false" width="100%"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:4a2f5c,100:07070b&height=120&section=footer" width="100%"/>
+
+<sub>convulsivever / depressiveforever · 2026</sub>
 
 </div>
