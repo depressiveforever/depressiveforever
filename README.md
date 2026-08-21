@@ -65,7 +65,7 @@ Discord bots, REST API integration, async programming, responsive UI
 Desktop apps, OOP across four languages, game modding logic
 
 ![Python](https://img.shields.io/badge/-Python-101017?style=flat-square&logo=python&logoColor=3776ab)
-![CSharp](https://img.shields.io/badge/-C%23-101017?style=flat-square&logo=csharp&logoColor=9b7cff)
+![CSharp](https://img.shields.io/badge/-C%23-101017?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cG9seWdvbiBwb2ludHM9IjUsMjYgNTAsMiA5NSwyNiA1MCw1MCIgZmlsbD0iIzlCNTlCNiIvPjxwb2x5Z29uIHBvaW50cz0iOTUsMjYgOTUsNzQgNTAsOTggNTAsNTAiIGZpbGw9IiM2ODIxN0EiLz48cG9seWdvbiBwb2ludHM9IjUwLDk4IDUsNzQgNSwyNiA1MCw1MCIgZmlsbD0iIzVDMkQ4MiIvPjxwYXRoIGQ9Ik01OCAzNEEyMCAyMCAwIDEgMCA1OCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxsaW5lIHgxPSI3MiIgeTE9IjUwIiB4Mj0iNzIiIHkyPSI3MCIvPjxsaW5lIHgxPSI4MyIgeTE9IjUwIiB4Mj0iODMiIHkyPSI3MCIvPjxsaW5lIHgxPSI2NSIgeTE9IjU3IiB4Mj0iOTAiIHkyPSI1NyIvPjxsaW5lIHgxPSI2NSIgeTE9IjY1IiB4Mj0iOTAiIHkyPSI2NSIvPjwvZz48L3N2Zz4=)
 ![Dotnet](https://img.shields.io/badge/-.NET-101017?style=flat-square&logo=dotnet&logoColor=9b7cff)
 ![C++](https://img.shields.io/badge/-C++-101017?style=flat-square&logo=cplusplus&logoColor=00599c)
 ![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
