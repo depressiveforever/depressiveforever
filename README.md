@@ -15,7 +15,6 @@
 
 <br/>
 
-<a href="https://t.me/convulsiveme"><img src="https://img.shields.io/badge/TELEGRAM-@convulsiveme-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 <a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/TELEGRAM-@devastatedpersonality-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
 </div>
