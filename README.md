@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://depressiveforever.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff" /></a>
+<a href="https://portfolio.convulsivever.workers.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff" /></a>
 <a href="https://www.reddit.com/user/cxzbipolar/"><img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
 <a href="https://x.com/convulsivever"><img src="https://img.shields.io/badge/X-101017?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://www.instagram.com/convulsivever"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -99,8 +99,8 @@ Relational schemas, server hardening, security audits
 ## 03 · Selected Work
 
 <table>
-<tr><td width="60px" align="center"><b>01</b></td><td><b>SONAR — Lead Parser</b><br/><sub>Desktop app on Rust + Tauri 2 + React: async lead collection from 2GIS, Yandex and OpenStreetMap via official APIs, deduplication, scoring, local SQLite and XLSX export. Portable ~15 MB exe, 94 core tests.</sub></td><td align="right"><code>Rust</code> <code>Tauri</code> <code>React</code></td></tr>
-<tr><td align="center"><b>02</b></td><td><b>Mailer — Mail Platform</b><br/><sub>Custom SMTP/IMAP clients in C++17 and WinAPI with no third-party libraries (SChannel, DPAPI), Electron UI in vanilla JS, Supabase backend, auto-updates with sha256 checks and certificate pinning.</sub></td><td align="right"><code>C++</code> <code>Electron</code> <code>Supabase</code></td></tr>
+<tr><td width="60px" align="center"><b>01</b></td><td><b>Sonar Parser — Lead Parser</b><br/><sub>Desktop app on Rust + Tauri 2 + React: async lead collection from 2GIS, Yandex and OpenStreetMap via official APIs, deduplication, scoring, local SQLite and XLSX export. Portable ~15 MB exe, 94 core tests.</sub></td><td align="right"><code>Rust</code> <code>Tauri</code> <code>React</code></td></tr>
+<tr><td align="center"><b>02</b></td><td><b>Sendora Software — Mail Platform</b><br/><sub>Email platform on Rust + Tauri 2: SMTP/IMAP clients, multiple domains, VPS hosting, auto-configuration, parsers for marketplaces and product platforms.</sub></td><td align="right"><code>Rust</code> <code>Tauri</code></td></tr>
 <tr><td align="center"><b>03</b></td><td><b>Bots &amp; Automation</b><br/><sub>Discord bots in Python and Node.js: slash commands, buttons, modals, webhooks, server moderation and administration.</sub></td><td align="right"><code>Python</code> <code>Node.js</code></td></tr>
 <tr><td align="center"><b>04</b></td><td><b>APIs &amp; Integrations</b><br/><sub>REST API design, OAuth authorization, connecting bots and web apps to external services.</sub></td><td align="right"><code>OAuth</code></td></tr>
 <tr><td align="center"><b>05</b></td><td><b>Databases</b><br/><sub>Relational schema design and query optimization in MySQL, PostgreSQL, and SQLite.</sub></td><td align="right"><code>SQL</code></td></tr>
@@ -109,7 +109,7 @@ Relational schemas, server hardening, security audits
 
 <div align="center">
 
-**→ [Full portfolio with project details](https://depressiveforever.github.io/portfolio/)**
+**→ [Full portfolio with project details](https://portfolio.convulsivever.workers.dev/)**
 
 </div>
 
