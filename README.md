@@ -4,12 +4,13 @@
 
 <p align="center">
   <b>Full-Stack Developer &amp; Software Engineer &amp; Web Designer &amp; Game Development &amp; AI &amp; Automation &amp; Cybersecurity &amp; System Administration</b><br/>
-  <sub>Web &nbsp;·&nbsp; Desktop &nbsp;·&nbsp; Mobile &nbsp;·&nbsp; Games &nbsp;·&nbsp; Backend &nbsp;·&nbsp; Graphics &nbsp;·&nbsp; Automation</sub>
+  <sub>Web &nbsp;В·&nbsp; Desktop &nbsp;В·&nbsp; Mobile &nbsp;В·&nbsp; Games &nbsp;В·&nbsp; Backend &nbsp;В·&nbsp; Graphics &nbsp;В·&nbsp; Automation</sub>
 </p>
 
 <br/>
 
 <a href="https://portfolio.convulsivever.workers.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-101017?style=for-the-badge&logo=safari&logoColor=9b7cff" /></a>
+<a href="https://portfolio.convulsivever.workers.dev/donate.html"><img src="https://img.shields.io/badge/SUPPORT%20MY%20WORK-9b7cff?style=for-the-badge&logo=tether&logoColor=white" /></a>
 <a href="https://www.reddit.com/user/cxzbipolar/"><img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
 <a href="https://x.com/convulsivever"><img src="https://img.shields.io/badge/X-101017?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://www.instagram.com/convulsivever"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -28,14 +29,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07070b,100:07070b&height=2&section=header" width="100%"/>
 
-## 01 · About
+## 01 В· About
 
 <table>
 <tr><td>
 
 **Practicality by default.**
 
-I build software end to end — web products, desktop and mobile applications, backend services, games,
+I build software end to end вЂ” web products, desktop and mobile applications, backend services, games,
 graphics, automation and infrastructure. Architecture, programming languages, engine and tooling are
 chosen per project: from a small script or utility to a complex, high-load software system.
 
@@ -51,7 +52,7 @@ communication, one engineer accountable for the whole delivery.
 
 <br/>
 
-## 02 · Directions
+## 02 В· Directions
 
 <table>
 <tr>
@@ -76,7 +77,7 @@ AI and machine-learning integration, business-process automation, data processin
 Cybersecurity and application security, secure architecture, authentication and access control, dependency auditing, server hardening.
 
 **Other directions**
-Supported per project requirements — the list above covers the usual cases, not the limit.
+Supported per project requirements вЂ” the list above covers the usual cases, not the limit.
 
 </td>
 </tr>
@@ -84,31 +85,31 @@ Supported per project requirements — the list above covers the usual cases, no
 
 <br/>
 
-## 03 · Selected Work
+## 03 В· Selected Work
 
-**Sonar Parser** — *Desktop · Data collection · Private Commercial Software*
+**Sonar Parser** вЂ” *Desktop В· Data collection В· Private Commercial Software*
 Lead-collection desktop application: Rust + Tauri 2 + React, local SQLite storage, XLSX export, asynchronous collection through official 2GIS / Yandex Maps / OpenStreetMap APIs, deduplication and lead scoring.
-`Rust` `Tauri 2` `React` `SQLite` — **Private Commercial Software · Closed Source** · no public download, source or demo
+`Rust` `Tauri 2` `React` `SQLite` вЂ” **Private Commercial Software В· Closed Source** В· no public download, source or demo
 
-**Sendora Software** — *Desktop · Email infrastructure · Private Commercial Software*
-Platform for owned mail infrastructure and permitted email campaigns — moving to a Rust / Tauri architecture: performance-focused core, modular design, native SMTP/IMAP clients, automatic mailbox setup.
-`Rust` `Tauri` `SMTP` `IMAP` — **Private Commercial Software · Closed Source** · no public download, source or demo · Rust / Tauri migration in progress
+**Sendora Software** вЂ” *Desktop В· Email infrastructure В· Private Commercial Software*
+Platform for owned mail infrastructure and permitted email campaigns вЂ” moving to a Rust / Tauri architecture: performance-focused core, modular design, native SMTP/IMAP clients, automatic mailbox setup.
+`Rust` `Tauri` `SMTP` `IMAP` вЂ” **Private Commercial Software В· Closed Source** В· no public download, source or demo В· Rust / Tauri migration in progress
 
-**FANMOTORS** — *Commercial website · Automotive dealership*
+**FANMOTORS** вЂ” *Commercial website В· Automotive dealership*
 Live dealership site: hand-written static multi-page architecture, custom routing, catalog data layer, motion layer, responsive layouts, SEO-ready markup.
-`HTML` `CSS` `JavaScript` — [fan-motors.ru](https://fan-motors.ru/)
+`HTML` `CSS` `JavaScript` вЂ” [fan-motors.ru](https://fan-motors.ru/)
 
-**Action Cam+** — *Garry's Mod addon · Steam Workshop · game modding*
+**Action Cam+** вЂ” *Garry's Mod addon В· Steam Workshop В· game modding*
 Reworked and expanded version of an existing Action Cam addon: head-mounted first- and third-person camera with six presets, Physgun and Toolgun support, smooth shot recoil, improved camera smoothing, sprint and breathing effects, damage micro-jolts and wall-collision reactions, reworked preset UI, a fix for preset-switch freezes and a performance pass for stable FPS.
-`Lua` `Source Engine` `Garry's Mod` — [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3665808722) · 14,107 subscribers · 282 ratings
+`Lua` `Source Engine` `Garry's Mod` вЂ” [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3665808722) В· 14,107 subscribers В· 282 ratings
 
-*Also shipped:* Discord bots · API integrations · database architecture · automation tooling · security review & system administration.
+*Also shipped:* Discord bots В· API integrations В· database architecture В· automation tooling В· security review & system administration.
 
-<sub>[Full case studies →](https://portfolio.convulsivever.workers.dev/portfolio.html)</sub>
+<sub>[Full case studies в†’](https://portfolio.convulsivever.workers.dev/portfolio.html)</sub>
 
 <br/>
 
-## 04 · Stack
+## 04 В· Stack
 
 <table>
 <tr>
@@ -159,11 +160,11 @@ Reworked and expanded version of an existing Action Cam addon: head-mounted firs
 </tr>
 </table>
 
-<sub>Examples, not a closed list — the stack is selected per project.</sub>
+<sub>Examples, not a closed list вЂ” the stack is selected per project.</sub>
 
 <br/>
 
-## 05 · Stats
+## 05 В· Stats
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=depressiveforever&hide_border=true&background=07070b&stroke=292933&ring=9b7cff&fire=ff55b8&currStreakLabel=f5f5f7&sideLabels=9b9ba9&dates=9b9ba9&currStreakNum=f5f5f7&sideNums=f5f5f7" height="195" alt="Contribution stats" />
@@ -181,19 +182,19 @@ Reworked and expanded version of an existing Action Cam addon: head-mounted firs
 
 <br/>
 
-## 06 · Process
+## 06 В· Process
 
-`01` Discovery & Requirements &nbsp;→&nbsp; `02` Architecture & Design &nbsp;→&nbsp; `03` Development &nbsp;→&nbsp; `04` Security Review &nbsp;→&nbsp; `05` QA & Testing &nbsp;→&nbsp; `06` Deployment & Support
+`01` Discovery & Requirements &nbsp;в†’&nbsp; `02` Architecture & Design &nbsp;в†’&nbsp; `03` Development &nbsp;в†’&nbsp; `04` Security Review &nbsp;в†’&nbsp; `05` QA & Testing &nbsp;в†’&nbsp; `06` Deployment & Support
 
 Every stage ends with a result you can check: architecture decisions, working implementation, security findings, test evidence, release package.
 
 <br/>
 
-## 07 · Contact
+## 07 В· Contact
 
 <a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/HAVE_A_PROJECT%3F_WRITE_ON_TELEGRAM-9b7cff?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
-<sub>Telegram is the fastest way to reach me · zxcbipolared@gmail.com</sub>
+<sub>Telegram is the fastest way to reach me В· zxcbipolared@gmail.com</sub>
 
 <br/>
 
@@ -201,6 +202,6 @@ Every stage ends with a result you can check: architecture decisions, working im
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,50:4a2f5c,100:07070b&height=120&section=footer" width="100%"/>
 
-<sub>convulsivever / depressiveforever · 2026</sub>
+<sub>convulsivever / depressiveforever В· 2026</sub>
 
 </div>
