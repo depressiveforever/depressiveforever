@@ -124,7 +124,7 @@ Reworked and expanded version of an existing Action Cam addon: head-mounted firs
 ![JavaScript](https://img.shields.io/badge/-JavaScript-101017?style=flat-square&logo=javascript&logoColor=f7df1e)
 ![Go](https://img.shields.io/badge/-Go-101017?style=flat-square&logo=go&logoColor=00add8)
 ![Java](https://img.shields.io/badge/-Java-101017?style=flat-square&logo=openjdk&logoColor=ea2d2e)
-![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
+![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=9b7cff)
 
 </td>
 <td valign="top" width="33%">
