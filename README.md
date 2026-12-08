@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070b,35:2c1f4a,65:4a2f5c,100:07070b&height=230&section=header&text=I%20BUILD.%20I%20BREAK.%20I%20FIX.&fontSize=36&fontColor=f5f5f7&fontAlignY=38&animation=fadeIn" width="100%"/>
 
 <p align="center">
-  <b>Independent Software Engineer &amp; Software Developer</b><br/>
+  <b>Full-Stack Developer &amp; Software Engineer &amp; Web Designer &amp; Game Development &amp; AI &amp; Automation &amp; Cybersecurity &amp; System Administration</b><br/>
   <sub>Web &nbsp;·&nbsp; Desktop &nbsp;·&nbsp; Mobile &nbsp;·&nbsp; Games &nbsp;·&nbsp; Backend &nbsp;·&nbsp; Graphics &nbsp;·&nbsp; Automation</sub>
 </p>
 
@@ -82,13 +82,13 @@ Supported per project requirements — the list above covers the usual cases, no
 
 ## 03 · Selected Work
 
-**Sonar Parser** — *Desktop · Data collection*
+**Sonar Parser** — *Desktop · Data collection · Private Commercial Software*
 Lead-collection desktop application: Rust + Tauri 2 + React, local SQLite storage, XLSX export, asynchronous collection through official 2GIS / Yandex Maps / OpenStreetMap APIs, deduplication and lead scoring.
-`Rust` `Tauri 2` `React` `SQLite` — private commercial product
+`Rust` `Tauri 2` `React` `SQLite` — **Private Commercial Software · Closed Source** · no public download, source or demo
 
-**Sendora Software** — *Desktop · Email infrastructure*
+**Sendora Software** — *Desktop · Email infrastructure · Private Commercial Software*
 Platform for owned mail infrastructure and permitted email campaigns — moving to a Rust / Tauri architecture: performance-focused core, modular design, native SMTP/IMAP clients, automatic mailbox setup.
-`Rust` `Tauri` `SMTP` `IMAP` — private product · migration in progress
+`Rust` `Tauri` `SMTP` `IMAP` — **Private Commercial Software · Closed Source** · no public download, source or demo · Rust / Tauri migration in progress
 
 **FANMOTORS** — *Commercial website · Automotive dealership*
 Live dealership site: hand-written static multi-page architecture, custom routing, catalog data layer, motion layer, responsive layouts, SEO-ready markup.
