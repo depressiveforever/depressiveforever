@@ -19,6 +19,10 @@
 <br/>
 
 <a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/TELEGRAM-@devastatedpersonality-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<br/>
+
+<a href="https://github.com/depressiveforever"><img src="https://komarev.com/ghpvc/?username=depressiveforever&label=PROFILE+VIEWS&color=9b7cff&style=for-the-badge" /></a>
+
 
 </div>
 
@@ -155,7 +159,25 @@ Live dealership site: hand-written static multi-page architecture, custom routin
 
 <br/>
 
-## 05 · Process
+## 05 · Stats
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=depressiveforever&hide_border=true&background=07070b&stroke=292933&ring=9b7cff&fire=ff55b8&currStreakLabel=f5f5f7&sideLabels=9b9ba9&dates=9b9ba9&currStreakNum=f5f5f7&sideNums=f5f5f7" height="195" alt="Contribution stats" />
+</p>
+
+<p align="center">
+<a href="https://github.com/depressiveforever?tab=followers"><img src="https://img.shields.io/github/followers/depressiveforever?style=for-the-badge&label=FOLLOWERS&color=9b7cff&labelColor=101017" alt="Followers" /></a>
+<a href="https://github.com/depressiveforever"><img src="https://img.shields.io/github/stars/depressiveforever?affiliations=OWNER&style=for-the-badge&label=STARS&color=9b7cff&labelColor=101017" alt="Stars" /></a>
+<a href="https://github.com/depressiveforever/portfolio/commits/main"><img src="https://img.shields.io/github/last-commit/depressiveforever/portfolio?style=for-the-badge&label=LAST+COMMIT&color=9b7cff&labelColor=101017" alt="Last commit" /></a>
+<a href="https://github.com/depressiveforever/portfolio/issues"><img src="https://img.shields.io/github/issues/depressiveforever/portfolio?style=for-the-badge&label=OPEN+ISSUES&color=9b7cff&labelColor=101017" alt="Open issues" /></a>
+<img src="https://img.shields.io/github/created-at/depressiveforever/portfolio?style=for-the-badge&label=SITE+SINCE&color=9b7cff&labelColor=101017" alt="Site since" />
+</p>
+
+<sub>Live counters for this profile and the portfolio repository.</sub>
+
+<br/>
+
+## 06 · Process
 
 `01` Discovery & Requirements &nbsp;→&nbsp; `02` Architecture & Design &nbsp;→&nbsp; `03` Development &nbsp;→&nbsp; `04` Security Review &nbsp;→&nbsp; `05` QA & Testing &nbsp;→&nbsp; `06` Deployment & Support
 
@@ -163,9 +185,9 @@ Every stage ends with a result you can check: architecture decisions, working im
 
 <br/>
 
-## 06 · Contact
+## 07 · Contact
 
-<a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/HAVE_A_PROJECT?_WRITE_ON_TELEGRAM-9b7cff?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://t.me/devastatedpersonality"><img src="https://img.shields.io/badge/HAVE_A_PROJECT%3F_WRITE_ON_TELEGRAM-9b7cff?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
 <sub>Telegram is the fastest way to reach me · zxcbipolared@gmail.com</sub>
 
