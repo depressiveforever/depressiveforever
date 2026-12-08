@@ -98,6 +98,10 @@ Platform for owned mail infrastructure and permitted email campaigns — moving 
 Live dealership site: hand-written static multi-page architecture, custom routing, catalog data layer, motion layer, responsive layouts, SEO-ready markup.
 `HTML` `CSS` `JavaScript` — [fan-motors.ru](https://fan-motors.ru/)
 
+**Action Cam+** — *Garry's Mod addon · Steam Workshop · game modding*
+Reworked and expanded version of an existing Action Cam addon: head-mounted first- and third-person camera with six presets, Physgun and Toolgun support, smooth shot recoil, improved camera smoothing, sprint and breathing effects, damage micro-jolts and wall-collision reactions, reworked preset UI, a fix for preset-switch freezes and a performance pass for stable FPS.
+`Lua` `Source Engine` `Garry's Mod` — [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3665808722) · 14,107 subscribers · 282 ratings
+
 *Also shipped:* Discord bots · API integrations · database architecture · automation tooling · security review & system administration.
 
 <sub>[Full case studies →](https://portfolio.convulsivever.workers.dev/portfolio.html)</sub>
